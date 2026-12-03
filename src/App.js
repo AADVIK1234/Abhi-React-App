@@ -5,7 +5,7 @@ function App() {
   return (
    <>
    
-  <h2> Student Application</h2>
+  <h2> Rasmikanta is student of BJB collage</h2>
    
    </>
   );
